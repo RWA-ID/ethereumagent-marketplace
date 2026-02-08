@@ -1,0 +1,75 @@
+{
+  "name": "YieldMaximizer Pro",
+  "description": "Autonomous DeFi yield optimizer that maximizes returns across multiple protocols",
+  "image": "ipfs://QmAgentAvatar123/avatar.png",
+  "external_url": "https://ethereumagent.eth/agents/1",
+  
+  "attributes": [
+    {
+      "trait_type": "Agent Type",
+      "value": "DeFi Yield Farmer"
+    },
+    {
+      "trait_type": "Risk Profile",
+      "value": "Medium"
+    },
+    {
+      "trait_type": "Supported Chains",
+      "value": "Ethereum, Arbitrum, Optimism"
+    },
+    {
+      "trait_type": "Performance (90d)",
+      "value": "23.5% APY"
+    },
+    {
+      "trait_type": "Win Rate",
+      "value": "78%"
+    }
+  ],
+  
+  "erc8004": {
+    "version": "1.0",
+    "agentType": "autonomous",
+    "capabilities": [
+      "defi",
+      "yield-farming",
+      "liquidity-provision",
+      "risk-management",
+      "multi-chain"
+    ],
+    "execution": {
+      "runtime": "nodejs",
+      "codeHash": "ipfs://QmAgentCode456",
+      "dependencies": ["ethers.js", "viem", "web3.py"]
+    },
+    "requiredAPIs": [
+      {
+        "name": "Alchemy",
+        "purpose": "RPC access for DeFi protocols",
+        "required": true,
+        "minPermissions": ["read", "write"]
+      },
+      {
+        "name": "CoinGecko",
+        "purpose": "Price feeds",
+        "required": false
+      }
+    ],
+    "performance": {
+      "backtestPeriod": "90 days",
+      "totalReturn": "23.5%",
+      "sharpeRatio": 1.8,
+      "maxDrawdown": "5.2%",
+      "winRate": "78%",
+      "tradesExecuted": 127,
+      "avgTradeSize": "0.5 ETH"
+    },
+    "strategy": {
+      "description": "Dynamically allocates capital across Aave, Compound, and Curve based on real-time yields",
+      "riskLevel": "medium",
+      "minCapital": "0.1 ETH",
+      "maxCapital": "100 ETH",
+      "rebalanceFrequency": "hourly"
+    }
+  }
+}
